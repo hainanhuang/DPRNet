@@ -6,6 +6,9 @@
 > `/Users/bytedance/WorkSpace/DPRNet/DPRNet_投稿推荐.csv`。
 > 各次投稿的完整本地材料统一存放在 `paper/submissions/`，目录索引见其中
 > `README.md`。
+> **2026-12-15 最新状态**：#4 The Visual Computer（`b1c6e861-7da7-4e0d-bd7d-78c1af65f32a`）已于 2026-12-15 16:10 收到 Springer Nature 正式书面撤稿确认（`bhuvaneswari.rangasamy@springernature.com`，工单 `#12194738`），当前无在审稿件，已解锁转投。下一目标定为 **Applied Sciences（MDPI，T3，SCIE，Computing and Artificial Intelligence 常规栏目，APC CHF 2400）**，要求 T3 及以上、2027 年 3 月前在线见刊。润色定稿与 SuSy 材料见[作者确认数值版](../revisions/2026-12-14/README.md)。以下 12 月 13 日记录留作历史。
+> 2026-12-13：TVCJ 仍在审，**未撤稿、未转投**。在审稿指标与其所引原始日志存在差异，需要先由作者核实并联系编辑。新的 Applied Sciences / IEEE SPL 双路线、数据明细与审阅副本见[本次改投资料](../revisions/2026-12-13/README.md)；下文以往推断、时间和推荐顺序仅代表当时判断。
+> 作者补充：此前已两次邮件催询进度，均未收到回复，发送日期及正文未提供。下面提到的 11 月草稿是当时留档，不据此推断上述两封信的日期或内容。已准备[出版社支持工单草稿](../revisions/2026-12-13/TVC_support_request.txt)，尚未提交。
 
 ---
 
@@ -16,7 +19,7 @@
 | 1 | Neurocomputing | T2 | Elsevier | 2026-07-29 | `main_els`（elsarticle 单栏） | ❌ Desk reject → **拒绝转投(ATS Declined)** | 2026-08-01 | 编辑初筛拒稿，转投候选无对口刊，已选 Do not transfer |
 | 2 | **Machine Vision and Applications (MVAP)** | T4 | Springer | **2026-08-02** | `main_springer`（价值锚点重构版） | ↩️ **作者主动撤稿** | **2026-09-01** | 撤稿时页面仍显示 `With editor`；因毕业时限不能接受预期长周期而撤回，非拒稿 |
 | 3 | **Computers & Graphics** | T4 | Elsevier | **2026-09-23** | `main_cag_anonymous`（双栏、行号、双匿名） | ❌ **Desk reject** | **2026-09-23** | 稿号 `CAG-D-26-01076`；未外审，仅因 scope mismatch |
-| 4 | **The Visual Computer (TVCJ)** | T3 | Springer | **2026-09-29** | `submissions/04_the_visual_computer_2026-09-29`（实名主稿 + 可编辑源 ZIP） | 🔎 **Peer review** | — | 截至 2026-11-19：已邀请 >10 人，2 人接受，收到 1 份报告；页面最后更新 2026-10-21，无编辑决定 |
+| 4 | **The Visual Computer (TVCJ)** | T3 | Springer | **2026-09-29** | `submissions/04_the_visual_computer_2026-09-29`（实名主稿 + 可编辑源 ZIP） | ↩️ **作者主动撤稿** | **2026-12-15** | 10-21 后长期无更新且两次催稿未复；12-14 发正式撤稿信并开支持工单 `#12194738`，12-15 16:10 收到 Springer Nature 书面确认已撤回（非拒稿） |
 
 ---
 
@@ -154,7 +157,7 @@
 
 ---
 
-### 投稿 #4 — The Visual Computer（Springer，T3）🔎 Peer review
+### 投稿 #4 — The Visual Computer（Springer，T3）↩️ 已撤稿（2026-12-15）
 
 - **名单匹配**：学校名单以 JCR 题名 `VISUAL COMPUTER` 登记，级别 T3；对应
   Springer 现刊名 The Visual Computer。
@@ -214,6 +217,10 @@
   CHF 1800 APC，付费快线）。两刊官网均明确覆盖图像处理/计算机视觉，且分别有
   至少 4 篇和 3 篇 2024--2026 直接 SR 论文；Algorithms 当前为 ESCI，付费投稿前
   需确认学院是否另有 SCIE 硬要求。
+- **撤稿记录（2026-12-14 至 2026-12-15）**：
+  - 2026-12-14：因 2027 年 3 月前在线见刊毕业时限且两次催稿无回复，征得共同作者同意后由通讯作者邮箱 `huanghainan.7@cug.edu.cn` 向 `visualcomputer@miralab.ch`（抄送 `lixiang@cug.edu.cn`）发送正式撤稿邮件，并于同日提交 Springer Nature 官方支持工单（**Ticket ID `[#12194738]`**）。当晚 20:17 收到 Publishing Support（Jerwin Ellima，`journalsubmissions@springernature.com`）人工受理回复，确认已转交 TVC 编辑团队处理。
+  - 2026-12-15 16:10：收到 Springer Nature Submissions（Bhuvaneswari Rangasamy，`bhuvaneswari.rangasamy@springernature.com`）正式书面确认邮件（主题 `Re: Dynamic Prototype Routing for Lightweight Image Super-Resolution has been removed from our system`），明确确认稿件已撤回且移出审理系统。
+- **下一步**：待两位作者最终确认润色稿与 Table 5 细节后，向 **Applied Sciences**（MDPI，T3，SCIE，Computing and Artificial Intelligence 常规栏目，APC CHF 2400）提交转投。
 - **官方页面**：
   - <https://link.springer.com/journal/371/contact-the-journal>
   - <https://www.springer.com/journal/371>
@@ -236,14 +243,11 @@
 #3 Computers & Graphics (T4, Elsevier, 订阅免费)  ❌ scope desk reject 2026-09-23
       │  （未外审；技术质量未被否定）
       ▼
-#4 The Visual Computer (T3, Springer, 订阅免费)  🔎 2026-11-19 Peer review
-      │  （已邀 >10 人，2 人接受，收到 1 份报告；尚无决定）
-      │  被拒 → 转付费快线
+#4 The Visual Computer (T3, Springer, 订阅免费)  ↩️ 2026-12-15 作者主动撤稿
+      │  （外审 77 天无决定且两次催稿未复；工单 #12194738 次日书面确认撤回）
       ▼
-IJPRAI (T4, World Scientific, 投稿费 US$100)
-      │  被拒 → 付费快线
-      ▼
-Algorithms (T4, MDPI, APC CHF 1800)
+#5 Applied Sciences (T3, MDPI, SCIE, 常规栏目, APC CHF 2400)  ⏳ 待提交
+      │  （硬门槛 T3+，目标 2027-03 前在线见刊，材料位于 paper/revisions/2026-12-14/）
 ```
 
 - 模板成本：TVCJ 可复用 `main_springer` 正文，但需刷新作者信息、cover letter、

@@ -1,0 +1,16 @@
+Subject: Please route to the handling editor — benchmark discrepancy in a manuscript under review at The Visual Computer
+
+Dear Springer Nature Support Team,
+
+I am the corresponding author of “Dynamic Prototype Routing for Lightweight Image Super-Resolution,” submitted to The Visual Computer on September 29, 2026 (submission ID: b1c6e861-7da7-4e0d-bd7d-78c1af65f32a). I have sent two enquiries about its progress and have not received a reply.
+
+I am contacting you because we have identified a discrepancy that the handling editor should know about before reaching a decision. For Urban100 at fourfold enlargement, the submitted manuscript reports 26.89 dB; the test log cited for that result gives 26.82 dB, consistent with a separate check of the saved images. Other entries are also affected, and some comparisons with the baseline change direction.
+
+Could you please forward this message to the handling editor and confirm that it has been routed? I would appreciate the editor's guidance on how to provide the corrected results and whether the manuscript can remain in the current review round. If so, an indication of the likely timing of a first decision, if available, would help with my degree planning.
+
+I would like to keep the submission under consideration; this is not a withdrawal request.
+
+Kind regards,
+Hainan Huang
+School of Computer Science, China University of Geosciences (Wuhan)
+huanghainan.7@cug.edu.cn

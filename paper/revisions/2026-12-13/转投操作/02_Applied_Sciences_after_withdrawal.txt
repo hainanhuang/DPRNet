@@ -1,0 +1,17 @@
+Dear Editors of Applied Sciences,
+
+Please consider our research article, “Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution,” for the Computing and Artificial Intelligence section.
+
+In content-based super-resolution, two image features may be assigned to the same group even though one matches its prototype much more strongly than the other. Our method retains this difference: it uses the strongest assignment score to order features within each group, weight global attention, and adjust a soft mixture of image-specific prototypes.
+
+We evaluate the method on five bicubic benchmarks at three scales. We distinguish a comparison between routers trained in the same backbone from a comparison against the published CATANet model. An image-by-image analysis of 209 reconstructions on Urban100 and Manga109 shows where the two complete systems differ and why the internal router comparison should not be read as an overall accuracy or cost advantage. We believe this evidence will be useful to readers designing compact image-reconstruction networks.
+
+We confirm that neither the manuscript nor any parts of its content are currently under consideration for publication with or published in another journal.
+
+All authors have approved the manuscript and agree with its submission to Applied Sciences.
+
+Kind regards,
+Hainan Huang, corresponding author
+On behalf of Hainan Huang and Xiang Li
+School of Computer Science, China University of Geosciences (Wuhan)
+huanghainan.7@cug.edu.cn

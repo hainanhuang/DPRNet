@@ -3,12 +3,35 @@
 > 本文件有两个作用：(1) 实时记录进度；(2) 让下一次 AI 会话能快速看懂并接手。
 > 每次有实质进展，请更新「进度日志」与「当前快照」两节。
 
-> 📮 **投稿状态**：稿件已进入投稿阶段，逐次投稿台账见 `paper/plan/submission-log.md`。
-> 最新：**#4 The Visual Computer（Springer/T3）已于 2026-09-29 正式投稿**；
-> Springer Submission ID 为 `b1c6e861-7da7-4e0d-bd7d-78c1af65f32a`，
-> 版本 `v.1.0`。截至 2026-11-19，当前状态为 **Peer review**：编辑已邀请
-> 超过 10 名审稿人，2 名已接受邀请，已收到 1 份审稿报告；
-> 页面 `Last update` 显示 2026-10-21。
+> 📮 **投稿状态**：逐次投稿台账见 `paper/plan/submission-log.md`。
+> 最新：**#4 The Visual Computer（Springer/T3，`b1c6e861-7da7-4e0d-bd7d-78c1af65f32a`）已于 2026-12-15 16:10 正式书面确认撤稿**（工单 `#12194738`），当前无在审稿件。
+> 下一步：完成导师终核与推荐审稿人准备后，转投 **#5 Applied Sciences（MDPI/T3/SCIE，Computing and Artificial Intelligence 常规栏目，APC CHF 2400）**，目标 2027 年 3 月前在线见刊。
+
+---
+
+## 2026-12-15 · The Visual Computer 正式撤稿完成，解锁转投 Applied Sciences
+
+- **撤稿确认**：2026-12-14 向 `visualcomputer@miralab.ch` 发送正式撤稿邮件并同步提交 Springer Nature 支持工单（Ticket ID `[#12194738]`），当晚 20:17 由 Publishing Support（Jerwin Ellima）受理转发。2026-12-15 16:10 收到 Springer Nature Submissions（Bhuvaneswari Rangasamy，`bhuvaneswari.rangasamy@springernature.com`）书面确认邮件，主题为 `Re: Dynamic Prototype Routing for Lightweight Image Super-Resolution has been removed from our system`，明确确认稿件已撤回。
+- **毕业硬门槛确认**：作者明确学校要求 **T3 及以上**、**2027 年 3 月前在线见刊即可**、对 *Applied Sciences* 常规栏目无额外限制。全量核对《计算机科学与技术.xlsx》273 条 T1–T3 条目后，锁定 **Applied Sciences（Computing and Artificial Intelligence 常规栏目，T3，SCIE，CHF 2400）** 为唯一主攻路线。
+- **稿件润色与打包状态**：2026-12-14 已完成 [2026-12-14 转投包](../revisions/2026-12-14/README.md) 中 *Applied Sciences* 16 页长文与 *IEEE SPL* 3 页短稿的学术正文润色（清理第三人称审计措辞、Table 1/5 自曝式注释与冗余内部声明，保留全部作者确认数值），两份源 ZIP 均已独立 `latexmk` 重编验证，同步更新投稿信 PDF/TXT 与 SuSy 字段卡。
+- **待办下一步**：与导师终核润色版 PDF（含确认 Table 5 A3 PSNR 两列原始记录）、备齐 3–5 位推荐审稿人与发票抬头，然后尽快在 MDPI SuSy 正式提交。
+
+## 2026-12-14 · 作者指定转投稿数值
+
+作者要求沿用自己先前确定的结果，不再查看运行日志或以 PNG 复算指标。当前转投副本按既有 CSV 与 TVC 投稿表转录，区别“作者报告值”和独立复测；删除上一轮额外的逐图统计，同步图表、英文摘要、两种刊型、投稿信和填写卡。此决定替代下节的待办安排；下节保留为上一轮来源核对记录。[当前可用文件](../revisions/2026-12-14/README.md)。无对外提交。
+
+## 2026-12-13 · 在审稿数据核对及转投审阅稿（历史版本）
+
+来源冲突改变了对模型表现的判断。六月汇总表的 11 个 PSNR 和 9 个 SSIM 与其标注的三个原始测试日志不符。主稿插图所用模型输出也与原日志更吻合：已对三尺度 984 张 PNG 独立复算 PSNR，并与归档 CATANet ×4 在 209 张图上使用相同实现逐图配对。按主表显示精度，相对发表的 CATANet，DPRNet 的 15 项 PSNR 为 4 高、1 平、10 低。以前记录中“多数格提高”“整体优势”的说法不得直接复用。内部 EMA 对照检验完整路由替换，不隔离原型构建。A3 的 250k PSNR 三元组标为示例，新稿已舍弃其 PSNR 和方差主张。
+
+当前行动：作者核实训练机是否另有与六月更正表匹配的完整运行；及时告知 TVC 编辑；仍保持单投。备选为 Applied Sciences（T3，常规计算与 AI 栏目）或 IEEE Signal Processing Letters（T3，订阅路线）。本轮无对外操作。
+
+### 能力使用与验收
+
+- 阶段：既有英文期刊稿的多章节修订、选刊和投稿前核验。使用项目学术写作、同行自审、LaTeX/verification、期刊调研比较与工作簿处理；方法、实验、IEEE 和 MDPI 证据分项核对。
+- 已用：TVCJ 存档 ZIP、导师提供的选刊要求及用户状态截图、学校 Excel、训练/测试日志、配置与代码、作者逐 seed 填表、原始论文及出版社文章 history。未用历史预测表；未将单机型延迟或首决定统计作为录用依据。
+- 交付：[选刊/稿件导航](../revisions/2026-12-13/README.md)、[误差对账和改写说明](../revisions/2026-12-13/改稿与数据复核.md)。两套源包均从新目录解压编译；核对 LaTeX 交叉引用、摘要、图表、工作簿样本日期和逐图差值。原投稿档案不动。
+- 未解决：六月更正值的其他运行来源、250k 实验逐 seed 原日志、容量匹配消融和独立验证集；学校对录用/见刊/检索的具体期限。新稿是作者审阅稿。
 
 ---
 

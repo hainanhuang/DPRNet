@@ -1,0 +1,18 @@
+From: Hainan Huang <huanghainan.7@cug.edu.cn>
+To: The Visual Computer Editorial Office <visualcomputer@miralab.ch>
+Cc: Xiang Li <lixiang@cug.edu.cn>
+Subject: Formal withdrawal request — submission b1c6e861-7da7-4e0d-bd7d-78c1af65f32a
+
+Dear Editorial Office of The Visual Computer,
+
+On behalf of both authors, I am writing to withdraw our manuscript, “Dynamic Prototype Routing for Lightweight Image Super-Resolution,” submitted on September 29, 2026 (submission ID: b1c6e861-7da7-4e0d-bd7d-78c1af65f32a).
+
+During a review of our records, we identified discrepancies between some benchmark values in the submitted manuscript and the evaluation logs cited as their source. These discrepancies affect the interpretation of several comparisons. We would like to reconcile the records and revise the manuscript before seeking further consideration.
+
+Both authors agree to this withdrawal. Please stop the review process, update the submission record, and confirm in writing that the manuscript is no longer under consideration. We appreciate the time that the editor and reviewers have already devoted to the paper.
+
+Kind regards,
+Hainan Huang
+Corresponding author, on behalf of Hainan Huang and Xiang Li
+School of Computer Science, China University of Geosciences (Wuhan)
+huanghainan.7@cug.edu.cn

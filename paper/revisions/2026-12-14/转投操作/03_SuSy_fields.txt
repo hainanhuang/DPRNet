@@ -1,0 +1,46 @@
+Usage
+Author copy for SuSy. Use only once both authors approve the final text and the previous submission is closed. If the manuscript changes, regenerate or update the corresponding fields. Do not upload this file as an attachment.
+
+Journal / section / article type
+Applied Sciences
+Computing and Artificial Intelligence
+Article (regular submission; no Special Issue selected)
+
+Title
+Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution
+
+Abstract
+Grouping image tokens by their closest center lets distant features interact in lightweight single-image super-resolution, but keeping only the hard group label discards the strength of each token-to-center match. We propose Dynamic Prototype Routing (DPR), which builds an image-specific prototype bank from the current input, refines it with learned queries, and retains the maximum token-to-prototype matching score. This routing confidence guides three downstream operations: within-group token ordering, score-gated global attention, and a soft prototype fallback for ambiguous tokens. Integrated into the CATANet backbone, DPRNet is evaluated on five bicubic benchmarks across three upscaling factors. On Urban100, DPRNet achieves 33.15 dB at ×2, 29.06 dB at ×3, and 26.89 dB (0.8089 SSIM) at ×4 with 660 thousand parameters, improving upon published CATANet (33.09, 29.04, and 26.87 dB; 535 thousand parameters at ×4). In a controlled three-seed comparison within the same backbone at ×4, the complete DPR router outperforms an exponential moving-average (EMA) center router by 0.11 dB on Urban100 and 0.06 dB on Set5. Cumulative ablations further show that confidence ordering alone reduces accuracy, whereas combining confidence ordering, score gating, and soft prototype fallback achieves the highest reconstruction quality.
+
+Keywords
+single-image super-resolution; token routing; image reconstruction; prototype learning; attention
+
+Authors (in order)
+1. Hainan Huang | Given: Hainan | Family: Huang | Corresponding author: Yes
+huanghainan.7@cug.edu.cn | ORCID: https://orcid.org/0009-0002-6971-4311
+2. Xiang Li | Given: Xiang | Family: Li | Corresponding author: No
+lixiang@cug.edu.cn
+
+Affiliation (both authors)
+School of Computer Science, China University of Geosciences (Wuhan), Future City Campus, No. 68 Jincheng Street, East Lake High-tech Development Zone, Wuhan 430078, China
+
+Author contributions
+Conceptualization, H.H. and X.L.; methodology, software, validation, formal analysis, investigation, data curation, visualization and writing—original draft preparation, H.H.; supervision, resources, project administration and writing—review and editing, X.L.
+
+Funding
+This research received no external funding.
+
+Institutional review
+Not applicable.
+
+Informed consent
+Not applicable.
+
+Data availability
+The study uses DIV2K, Set5, Set14, BSD100, Urban100 and Manga109, available from their respective providers under the applicable terms of use. The authors' implementation and trained weights are not publicly available due to institutional restrictions.
+
+Use of generative AI (match manuscript)
+During manuscript preparation, GPT-6 (OpenAI) assisted with English-language editing and manuscript organization. The authors reviewed and edited all content and take full responsibility for the methods, data, and conclusions.
+
+Conflicts of interest
+The authors declare no conflicts of interest.

@@ -1,0 +1,15 @@
+Draft for author review only. Use the existing correspondence thread if there is one. The proposed message asks how to correct the record; it does not request withdrawal. Verify the figures and the absence of a later source run with the coauthor before sending.
+
+Subject: Discrepancy identified in benchmark results — submission b1c6e861-7da7-4e0d-bd7d-78c1af65f32a
+
+Dear Editorial Office of The Visual Computer,
+
+I am writing about our manuscript, “Dynamic Prototype Routing for Lightweight Image Super-Resolution,” submitted on September 29, 2026. While checking our benchmark results against the archived test logs, we found discrepancies between the values in the submitted table and the logs cited as their source. For example, the submitted Urban100 result at fourfold enlargement is 26.89 dB, whereas the archived run gives 26.82 dB. Recalculation from the saved images gives 26.82 dB as well. The differences affect the direction of several comparisons with CATANet and the wording of the abstract and results.
+
+Could you advise how best to provide the corrected table and manuscript? We can also provide an entry-by-entry comparison and the basis for each correction. If the corrected manuscript can be considered in the current round of review, an indication of the likely timing of a first decision, if available, would help me plan around my graduate degree requirements.
+
+Kind regards,
+Hainan Huang
+Corresponding author
+School of Computer Science, China University of Geosciences (Wuhan)
+huanghainan.7@cug.edu.cn
