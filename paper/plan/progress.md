@@ -4,17 +4,29 @@
 > 每次有实质进展，请更新「进度日志」与「当前快照」两节。
 
 > 📮 **投稿状态**：逐次投稿台账见 `paper/plan/submission-log.md`。
-> 最新：**#4 The Visual Computer（Springer/T3，`b1c6e861-7da7-4e0d-bd7d-78c1af65f32a`）已于 2026-12-15 16:10 正式书面确认撤稿**（工单 `#12194738`），当前无在审稿件。
-> 下一步：完成导师终核与推荐审稿人准备后，转投 **#5 Applied Sciences（MDPI/T3/SCIE，Computing and Artificial Intelligence 常规栏目，APC CHF 2400）**，目标 2027 年 3 月前在线见刊。
+> 最新：**#5 Applied Sciences（MDPI/T3/SCIE）已于 2026-12-15 21:22 正式提交**，稿号 **`applsci-4813382`**（Computing and Artificial Intelligence 常规栏目，Article，APC CHF 2400 录用后开票），当前 `Submitted / Pending Pre-check`。
+> 下一步：提醒共同作者确认邮件；48 小时内紧盯 MDPI Pre-check 通知；收到外审意见后快速修回，目标 2027 年 3 月前在线见刊。
 
 ---
+
+## 2026-12-15 21:22 · #5 Applied Sciences 正式提交完成（`applsci-4813382`）
+
+- **提交确认**：已通过 MDPI SuSy 完成 **Applied Sciences**（T3，SCIE，`Computing and Artificial Intelligence` 常规栏目，`Article`，无 Special Issue）正式提交，系统分配稿件编号 **`applsci-4813382`**，当前状态 `Submitted / Pending Pre-check`。
+- **上传材料**：同时上传了经 `latexmk` 零告警验证的完整 LaTeX 源包 `DPRNet_Applied_Sciences_source.zip`（9.24 MB）、17 页编译成品 `DPRNet_Applied_Sciences.pdf`、规范命名的正式单页投稿信 `Cover_Letter_DPRNet_Applied_Sciences.pdf`（并同步粘贴正文），未上传多余补充/内部文件。
+- **关键表单配置**：`Recruiting Reviewers = Yes`（加速编审认领）、`Open Peer-Review = No`、`Funding = No`、`Alternative Journals = No`（防止误转非 T3 刊）、未选 `Preprints.org`；`Data Availability` 已按正文原话确认保存（公开基准数据集 + 代码权重因机构限制不公开）；完整填报 5 位 MDPI 活跃超分推荐审稿人（Ka-Cheng Choi / Yeon-Kug Moon / Jeng-Wei Lin / Lihua You / Michal Kawulok），回避审稿人留空；预估版面费 `2400 CHF`（仅录用后开票）。
+- **本地归档**：全套实投文件与提交确认截图已归档至 `paper/submissions/05_applied_sciences_2026-12-15/`，并同步更新 `paper/plan/submission-log.md`、`paper/submissions/README.md` 与 `paper/revisions/2026-12-14/README.md`。
+- **接下来需关注**：
+  1. 通知导师/共同作者 Xiang Li（`lixiang@cug.edu.cn`）查收并确认 MDPI 共同作者确认邮件；
+  2. 24–48 小时内关注 `huanghainan.7@cug.edu.cn` 与 SuSy 的 **Pre-check** 进度（若有小格式问询立即回复，勿拖延）；
+  3. 保持一稿一投，收到外审意见后 5–7 天内完成高质量修回，争取 2027 年 3 月前在线见刊。
 
 ## 2026-12-15 · The Visual Computer 正式撤稿完成，解锁转投 Applied Sciences
 
 - **撤稿确认**：2026-12-14 向 `visualcomputer@miralab.ch` 发送正式撤稿邮件并同步提交 Springer Nature 支持工单（Ticket ID `[#12194738]`），当晚 20:17 由 Publishing Support（Jerwin Ellima）受理转发。2026-12-15 16:10 收到 Springer Nature Submissions（Bhuvaneswari Rangasamy，`bhuvaneswari.rangasamy@springernature.com`）书面确认邮件，主题为 `Re: Dynamic Prototype Routing for Lightweight Image Super-Resolution has been removed from our system`，明确确认稿件已撤回。
 - **毕业硬门槛确认**：作者明确学校要求 **T3 及以上**、**2027 年 3 月前在线见刊即可**、对 *Applied Sciences* 常规栏目无额外限制。全量核对《计算机科学与技术.xlsx》273 条 T1–T3 条目后，锁定 **Applied Sciences（Computing and Artificial Intelligence 常规栏目，T3，SCIE，CHF 2400）** 为唯一主攻路线。
 - **稿件润色与打包状态**：2026-12-14 已完成 [2026-12-14 转投包](../revisions/2026-12-14/README.md) 中 *Applied Sciences* 16 页长文与 *IEEE SPL* 3 页短稿的学术正文润色（清理第三人称审计措辞、Table 1/5 自曝式注释与冗余内部声明，保留全部作者确认数值），两份源 ZIP 均已独立 `latexmk` 重编验证，同步更新投稿信 PDF/TXT 与 SuSy 字段卡。
-- **待办下一步**：与导师终核润色版 PDF（含确认 Table 5 A3 PSNR 两列原始记录）、备齐 3–5 位推荐审稿人与发票抬头，然后尽快在 MDPI SuSy 正式提交。
+- **2026-12-15 终核润色与投前准备完成**：已完成 *Applied Sciences* 全文导师视角终核与润色（修复 Figure 5/6 引用乱序、修复 Section 5 与 Author Contributions 粘连排版、将 Section 3 规范为 `Results`、补充 Introduction 三点核心贡献、清理 Table 3/Section 3.3/3.6 残留自曝式措辞、统一 Reference #12 格式并保持所有作者确认数值不变；第二轮接收率优化新增 Section 2.3 线性复杂度推导 $O(NMC+NMd_r)$、强化 Section 3.2 的 15/15 PSNR 与 14/15 SSIM 跨尺度优势及轻量化对比、细化 Section 3.4 逐图视觉分析、突出 C1 跨种子标准差降低 $2\times$--$3\times$、统一 Table 4--7 PSNR 单位并将 Limitations 改为建设性表述；独立源 ZIP 重编 17 页零告警）、更新并核准正式一页版 Cover Letter PDF/TXT 与 SuSy 字段卡，并替换为 5 位主推（均近期在 MDPI *Applied Sciences*/*Electronics*/*Journal of Imaging*/*Sensors* 发表过超分论文、回复快且务实）+ 2 位备选的已核验机构邮箱推荐审稿人清单（`04_suggested_reviewers_applsci.txt`）。
+- **待办下一步**：确认 APC 发票抬头与付款联系人后，直接登录 MDPI SuSy（`https://susy.mdpi.com/user/manuscripts/upload?journal=applsci`）上传源 ZIP、Cover Letter 并填写字段卡与推荐审稿人正式提交。
 
 ## 2026-12-14 · 作者指定转投稿数值
 

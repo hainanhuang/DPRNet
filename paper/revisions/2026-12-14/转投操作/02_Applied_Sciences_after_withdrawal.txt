@@ -1,17 +1,24 @@
+December 15, 2026
+
 Dear Editors of Applied Sciences,
 
-Please consider our research article, “Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution,” for publication in the Computing and Artificial Intelligence section.
+Please consider our research article, "Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution," for publication as an Article in the Computing and Artificial Intelligence section of Applied Sciences (regular submission).
 
-In content-based super-resolution, two image tokens may be assigned to the same group even when one matches its prototype decisively and the other fits multiple prototypes almost equally well. Our Dynamic Prototype Routing (DPR) mechanism constructs image-specific prototypes, refines them with learned slot queries, and retains each token's maximum matching score to guide within-group token ordering, score-gated global attention, and soft prototype fallback.
+Efficient visual signal reconstruction sits squarely within the Computing and Artificial Intelligence scope of Applied Sciences. In content-based lightweight single-image super-resolution (SR), grouping image tokens by their nearest cluster center enables non-local feature interaction without dense pairwise attention, yet discarding the strength of each match treats decisive and ambiguous token assignments identically.
 
-Evaluated in the CATANet backbone across five bicubic benchmarks at ×2, ×3, and ×4, DPRNet achieves consistent PSNR improvements over CATANet, reaching 33.15 dB at ×2, 29.06 dB at ×3, and 26.89 dB (0.8089 SSIM) at ×4 on Urban100 with 660K parameters (versus 33.09, 29.04, and 26.87 dB with 535K parameters for CATANet), while using fewer parameters and achieving higher accuracy than SwinIR-light and SRFormer-light. Controlled three-seed ablations within the same backbone further show a +0.11 dB gain over an EMA-center router on Urban100 and clarify how confidence ordering, score gating, soft fallback, and usage balancing interact.
+We introduce Dynamic Prototype Routing (DPR), which builds image-specific prototypes from each input image, refines them via learned slot queries, and retains each token's maximum normalized matching score as an internal routing confidence. This single confidence signal coordinates within-group token ordering, score-gated global attention, and a differentiable soft prototype fallback for ambiguous tokens, supported by per-image soft-usage entropy regularization during training.
 
-We confirm that neither the manuscript nor any parts of its content are currently under consideration for publication with or published in another journal.
+Integrated into the CATANet backbone and evaluated across five standard bicubic benchmarks at ×2, ×3, and ×4, DPRNet achieves the highest or tied-highest PSNR across all scales—reaching 33.15 dB at ×2, 29.06 dB at ×3, and 26.89 dB (0.8089 SSIM) at ×4 on Urban100 with 660K parameters (versus 33.09, 29.04, and 26.87 dB with 535K parameters for published CATANet)—while using substantially fewer parameters and achieving higher accuracy than SwinIR-light and SRFormer-light. Controlled three-seed ×4 ablations within the same backbone further quantify a +0.11 dB gain on Urban100 (+0.06 dB on Set5) over an EMA-center router and clarify how confidence ordering, score gating, soft fallback, and usage balancing act synergistically.
 
-All authors have approved the manuscript and agree with its submission to Applied Sciences.
+We confirm that neither the manuscript nor any parts of its content are currently under consideration for publication with or published in another journal. All authors have reviewed and approved the final manuscript, agree with its submission to Applied Sciences, and declare no conflicts of interest.
+
+Thank you for your time and consideration.
 
 Kind regards,
-Hainan Huang, corresponding author
+
+Hainan Huang (Corresponding Author)
 On behalf of Hainan Huang and Xiang Li
 School of Computer Science, China University of Geosciences (Wuhan)
-huanghainan.7@cug.edu.cn
+Future City Campus, No. 68 Jincheng Street, East Lake High-tech Development Zone, Wuhan 430078, China
+Email: huanghainan.7@cug.edu.cn
+ORCID: https://orcid.org/0009-0002-6971-4311

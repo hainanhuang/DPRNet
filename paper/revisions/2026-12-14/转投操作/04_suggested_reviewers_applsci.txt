@@ -1,0 +1,85 @@
+Applied Sciences (MDPI) - Suggested Reviewers (MDPI-Native, Fast & Pragmatic Slate)
+===================================================================================
+
+Manuscript:
+Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution
+
+Selection Strategy (Optimized for Fast Turnaround & Fair Evaluation in MDPI):
+- Every primary candidate below has RECENTLY PUBLISHED image super-resolution research in MDPI journals (including Applied Sciences itself, Electronics, Journal of Imaging, and Sensors).
+- Because they are familiar with MDPI's 7-10 day review cadence and applied-engineering acceptance criteria, they are significantly more likely to accept invitations quickly and provide constructive, pragmatic reviews than overloaded CVPR chair professors.
+- All 5 primary candidates have verified official university email addresses, span 5 independent institutions across 5 regions/countries, and have zero institutional affiliation with China University of Geosciences (Wuhan).
+- Before submitting, confirm that neither Hainan Huang nor Xiang Li has co-authored or collaborated with any candidate during the past 3 years.
+- Enter these names ONLY in the SuSy "Suggest Reviewers" form (NOT in the Cover Letter).
+
+--------------------------------------------------------------
+Primary Reviewer 1 (Recent Applied Sciences SISR author!)
+--------------------------------------------------------------
+Given name: Ka-Cheng
+Family name: Choi
+Affiliation: Faculty of Applied Sciences, Macao Polytechnic University, Macao, China
+Country / Region: Macao, China
+Institutional email: rebeccachoi@mpu.edu.mo
+Verified MDPI SR Record: "Frequency-Aware Adaptive Fusion Gate for Single Image Super-Resolution", Applied Sciences (MDPI), 2026, 16(12), 5954 (doi:10.3390/app16125954)
+Reason: Directly publishes attention/gating single-image super-resolution research in Applied Sciences, familiar with the journal's review standards and lightweight SR benchmarking.
+
+--------------------------------------------------------------
+Primary Reviewer 2 (Active MDPI SISR corresponding author)
+--------------------------------------------------------------
+Given name: Yeon-Kug
+Family name: Moon
+Affiliation: Department of Artificial Intelligence and Data Science, Sejong University, Seoul, Republic of Korea
+Country / Region: Republic of Korea
+Institutional email: ykmoon@sejong.ac.kr
+Verified MDPI SR Record: "Frequency Domain-Based Super Resolution Using Two-Dimensional Structure Consistency", Journal of Imaging (MDPI), 2024, 10(11), 266 (doi:10.3390/jimaging10110266)
+Reason: Active MDPI corresponding author in single-image super-resolution and structural reconstruction, well suited to evaluate benchmark performance and controlled ablations fairly and promptly.
+
+--------------------------------------------------------------
+Primary Reviewer 3 (Active MDPI hybrid-attention SISR author)
+--------------------------------------------------------------
+Given name: Jeng-Wei
+Family name: Lin
+Affiliation: Department of Information Engineering and Computer Science, Feng Chia University, Taichung, Taiwan
+Country / Region: Taiwan
+Institutional email: jhewlin@fcu.edu.tw
+Verified MDPI SR Record: "Enhancing Image Super-Resolution Models with Shift Operations and Hybrid Attention Mechanisms", Electronics (MDPI), 2025, 14(15), 2974 (doi:10.3390/electronics14152974)
+Reason: Published directly on hybrid attention and lightweight enhancement for single-image super-resolution in MDPI Electronics, closely aligned with DPRNet's attention-routing mechanism and efficiency profile.
+
+--------------------------------------------------------------
+Primary Reviewer 4 (Active MDPI dilated-attention SISR professor)
+--------------------------------------------------------------
+Given name: Lihua
+Family name: You
+Affiliation: Faculty of Media and Communication, Bournemouth University, Poole, United Kingdom
+Country / Region: United Kingdom
+Institutional email: lyou@bournemouth.ac.uk
+Verified MDPI SR Record: "Improving Single-Image Super-Resolution with Dilated Attention", Electronics (MDPI), 2024, 13(12), 2281 (doi:10.3390/electronics13122281)
+Reason: Experienced UK academic and MDPI corresponding author working on attention-based single-image super-resolution, providing constructive and timely methodological review.
+
+--------------------------------------------------------------
+Primary Reviewer 5 (Active MDPI SR researcher in Europe)
+--------------------------------------------------------------
+Given name: Michal
+Family name: Kawulok
+Affiliation: Department of Algorithmics and Software, Silesian University of Technology, Gliwice, Poland
+Country / Region: Poland
+Institutional email: michal.kawulok@polsl.pl
+Verified MDPI SR Record: Multiple MDPI Sensors / Remote Sensing image super-resolution publications (e.g., doi:10.3390/rs15133287)
+Reason: Longstanding contributor to image super-resolution research and active MDPI author/reviewer with deep expertise in quantitative SR evaluation and ablation protocols.
+
+==============================================================
+Optional Backup Reviewers (Active Efficient-SR Specialists)
+==============================================================
+
+Backup 1:
+Given name: Bin
+Family name: Ren
+Affiliation: Department of Information Engineering and Computer Science (DISI), University of Trento, Trento, Italy
+Institutional email: bin.ren@unitn.it
+Reason: Lead organizer of NTIRE 2024–2026 Efficient Super-Resolution Challenges; active early-career specialist in lightweight SR.
+
+Backup 2:
+Given name: Junsuk
+Family name: Choe
+Affiliation: Department of Computer Science and Engineering, Sogang University, Seoul, Republic of Korea
+Institutional email: jschoe@sogang.ac.kr
+Reason: Associate Professor specializing in lightweight Vision Transformer super-resolution (LMLT, ICCVW 2025).

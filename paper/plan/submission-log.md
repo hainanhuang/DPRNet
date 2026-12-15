@@ -6,7 +6,7 @@
 > `/Users/bytedance/WorkSpace/DPRNet/DPRNet_投稿推荐.csv`。
 > 各次投稿的完整本地材料统一存放在 `paper/submissions/`，目录索引见其中
 > `README.md`。
-> **2026-12-15 最新状态**：#4 The Visual Computer（`b1c6e861-7da7-4e0d-bd7d-78c1af65f32a`）已于 2026-12-15 16:10 收到 Springer Nature 正式书面撤稿确认（`bhuvaneswari.rangasamy@springernature.com`，工单 `#12194738`），当前无在审稿件，已解锁转投。下一目标定为 **Applied Sciences（MDPI，T3，SCIE，Computing and Artificial Intelligence 常规栏目，APC CHF 2400）**，要求 T3 及以上、2027 年 3 月前在线见刊。润色定稿与 SuSy 材料见[作者确认数值版](../revisions/2026-12-14/README.md)。以下 12 月 13 日记录留作历史。
+> **2026-12-15 21:22 最新状态**：**#5 Applied Sciences（MDPI，T3，SCIE）已正式提交**，稿件编号 **`applsci-4813382`**（Computing and Artificial Intelligence 常规栏目，Article，无 Special Issue，APC CHF 2400 录用后开票），当前状态 `Submitted / Pending Pre-check`，归档位于 `paper/submissions/05_applied_sciences_2026-12-15/`。此前 #4 The Visual Computer（`b1c6e861-7da7-4e0d-bd7d-78c1af65f32a`）已于 2026-12-15 16:10 收到 Springer Nature 正式书面撤稿确认（工单 `#12194738`），严格保持一稿一投。以下 12 月 13 日记录留作历史。
 > 2026-12-13：TVCJ 仍在审，**未撤稿、未转投**。在审稿指标与其所引原始日志存在差异，需要先由作者核实并联系编辑。新的 Applied Sciences / IEEE SPL 双路线、数据明细与审阅副本见[本次改投资料](../revisions/2026-12-13/README.md)；下文以往推断、时间和推荐顺序仅代表当时判断。
 > 作者补充：此前已两次邮件催询进度，均未收到回复，发送日期及正文未提供。下面提到的 11 月草稿是当时留档，不据此推断上述两封信的日期或内容。已准备[出版社支持工单草稿](../revisions/2026-12-13/TVC_support_request.txt)，尚未提交。
 
@@ -20,6 +20,7 @@
 | 2 | **Machine Vision and Applications (MVAP)** | T4 | Springer | **2026-08-02** | `main_springer`（价值锚点重构版） | ↩️ **作者主动撤稿** | **2026-09-01** | 撤稿时页面仍显示 `With editor`；因毕业时限不能接受预期长周期而撤回，非拒稿 |
 | 3 | **Computers & Graphics** | T4 | Elsevier | **2026-09-23** | `main_cag_anonymous`（双栏、行号、双匿名） | ❌ **Desk reject** | **2026-09-23** | 稿号 `CAG-D-26-01076`；未外审，仅因 scope mismatch |
 | 4 | **The Visual Computer (TVCJ)** | T3 | Springer | **2026-09-29** | `submissions/04_the_visual_computer_2026-09-29`（实名主稿 + 可编辑源 ZIP） | ↩️ **作者主动撤稿** | **2026-12-15** | 10-21 后长期无更新且两次催稿未复；12-14 发正式撤稿信并开支持工单 `#12194738`，12-15 16:10 收到 Springer Nature 书面确认已撤回（非拒稿） |
+| 5 | **Applied Sciences** | T3 | MDPI | **2026-12-15** | `submissions/05_applied_sciences_2026-12-15`（17 页 MDPI 润色定稿 PDF + LaTeX 源 ZIP） | ⏳ **Submitted / Pending Pre-check** | — | 稿号 **`applsci-4813382`**；Computing and Artificial Intelligence 常规栏目（非 Special Issue）；5 位 MDPI 领域活跃推荐审稿人已填报；目标 2027-03 前在线见刊 |
 
 ---
 
@@ -220,12 +221,39 @@
 - **撤稿记录（2026-12-14 至 2026-12-15）**：
   - 2026-12-14：因 2027 年 3 月前在线见刊毕业时限且两次催稿无回复，征得共同作者同意后由通讯作者邮箱 `huanghainan.7@cug.edu.cn` 向 `visualcomputer@miralab.ch`（抄送 `lixiang@cug.edu.cn`）发送正式撤稿邮件，并于同日提交 Springer Nature 官方支持工单（**Ticket ID `[#12194738]`**）。当晚 20:17 收到 Publishing Support（Jerwin Ellima，`journalsubmissions@springernature.com`）人工受理回复，确认已转交 TVC 编辑团队处理。
   - 2026-12-15 16:10：收到 Springer Nature Submissions（Bhuvaneswari Rangasamy，`bhuvaneswari.rangasamy@springernature.com`）正式书面确认邮件（主题 `Re: Dynamic Prototype Routing for Lightweight Image Super-Resolution has been removed from our system`），明确确认稿件已撤回且移出审理系统。
-- **下一步**：待两位作者最终确认润色稿与 Table 5 细节后，向 **Applied Sciences**（MDPI，T3，SCIE，Computing and Artificial Intelligence 常规栏目，APC CHF 2400）提交转投。
+- **结案状态**：已正式撤回结案，并于同日（2026-12-15 21:22）转投 **#5 Applied Sciences**（`applsci-4813382`）。
 - **官方页面**：
   - <https://link.springer.com/journal/371/contact-the-journal>
   - <https://www.springer.com/journal/371>
   - <https://www.springer.com/journal/371/submission-guidelines>
   - <https://www.springer.com/journal/371/how-to-publish-with-us>
+
+### 投稿 #5 — Applied Sciences（MDPI，T3，SCIE，常规栏目）
+
+- **稿件编号（Manuscript ID）**：`applsci-4813382`
+- **标题**：Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution
+- **栏目 / 稿件类型**：`Computing and Artificial Intelligence`（常规栏目，未选 Special Issue）/ `Article`
+- **投稿时间**：2026-12-15 21:22 CST（13:22 UTC），平台 MDPI SuSy
+- **当前状态**：`Submitted / Pending Pre-check`
+- **通讯作者**：Hainan Huang（Mr.，`huanghainan.7@cug.edu.cn`，ORCID `0009-0002-6971-4311`）；第二作者 Xiang Li（`lixiang@cug.edu.cn`）
+- **共同单位**：School of Computer Science, China University of Geosciences (Wuhan), Future City Campus, No. 68 Jincheng Street, East Lake High-tech Development Zone, Wuhan 430078, China
+- **本地归档**：`paper/submissions/05_applied_sciences_2026-12-15/`（含 17 页编译定稿 `DPRNet_Applied_Sciences.pdf`、9.24 MB 完整 LaTeX 源包 `DPRNet_Applied_Sciences_source.zip`、正式单页 `Cover_Letter_DPRNet_Applied_Sciences.pdf`、字段卡、推荐审稿人清单、提交确认记录与确认页截图 `submission_confirmation_2026-12-15.png`）
+- **核心数值口径**：沿用作者确认值（Urban100 ×2/×3/×4：`33.15 / 29.06 / 26.89 dB`，×4 SSIM `0.8089`，`660 K` 参数；Manga109 ×4：`31.32 dB / 0.9181`；三随机种子 ×4 C1 消融：DPR `26.87±0.02` vs EMA `26.76±0.06` dB on Urban100，`32.57±0.02` vs `32.51±0.04` dB on Set5）。独立 `latexmk` 验证 0 Error / 0 Undefined / 0 Overfull / 0 Underfull。
+- **关键提交选项**：
+  - `Published materials`: No；`Recruiting Reviewers`: Yes（加速编审认领）；`Open Peer-Review`: No；`Funding`: No（与正文一致）；`Alternative Journals`: No（避免自动转投至非 T3 期刊）；未选 `Preprints.org`；
+  - `Data Availability`: `Original data generated = Yes`，`Publicly available repository = No`，已填入与正文逐字一致的声明（使用公开基准数据集，代码与权重因机构限制不公开）；
+  - `GenAI Disclosure`: 声明使用 GPT-6 (OpenAI) 进行英文润色与结构整理（与正文一致）；
+  - `APC`: `2400 CHF`（无提前收费，仅在录用后开票）。
+- **推荐审稿人（5 位 MDPI 活跃超分研究者，均已核验机构邮箱；回避审稿人留空）**：
+  1. Ka-Cheng Choi (`rebeccachoi@mpu.edu.mo`, Macao Polytechnic University)
+  2. Yeon-Kug Moon (`ykmoon@sejong.ac.kr`, Sejong University)
+  3. Jeng-Wei Lin (`jhewlin@fcu.edu.tw`, Feng Chia University)
+  4. Lihua You (`lyou@bournemouth.ac.uk`, Bournemouth University)
+  5. Michal Kawulok (`michal.kawulok@polsl.pl`, Silesian University of Technology)
+- **后续跟进**：
+  1. 提醒共同作者 Xiang Li（`lixiang@cug.edu.cn`）留意并确认 MDPI 共同作者确认邮件；
+  2. 24–48 小时内关注邮箱与 SuSy 预审（Pre-check）状态，如有格式/声明补充需求当天响应；
+  3. 外审返修预计 2–4 周，收到审稿意见后在 5–7 天内高质量回复以冲刺 2027 年 3 月前在线见刊。
 
 ---
 
@@ -246,8 +274,8 @@
 #4 The Visual Computer (T3, Springer, 订阅免费)  ↩️ 2026-12-15 作者主动撤稿
       │  （外审 77 天无决定且两次催稿未复；工单 #12194738 次日书面确认撤回）
       ▼
-#5 Applied Sciences (T3, MDPI, SCIE, 常规栏目, APC CHF 2400)  ⏳ 待提交
-      │  （硬门槛 T3+，目标 2027-03 前在线见刊，材料位于 paper/revisions/2026-12-14/）
+#5 Applied Sciences (T3, MDPI, SCIE, 常规栏目, APC CHF 2400)  ⏳ 已提交（2026-12-15，applsci-4813382）
+      │  （Pending Pre-check；硬门槛 T3+，目标 2027-03 前在线见刊，归档 paper/submissions/05_applied_sciences_2026-12-15/）
 ```
 
 - 模板成本：TVCJ 可复用 `main_springer` 正文，但需刷新作者信息、cover letter、

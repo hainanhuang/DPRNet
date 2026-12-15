@@ -1,7 +1,4 @@
-Usage
-Author copy for SuSy. Use only once both authors approve the final text and the previous submission is closed. If the manuscript changes, regenerate or update the corresponding fields. Do not upload this file as an attachment.
-
-Journal / section / article type
+Journal / Section / Article type
 Applied Sciences
 Computing and Artificial Intelligence
 Article (regular submission; no Special Issue selected)
@@ -10,7 +7,7 @@ Title
 Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution
 
 Abstract
-Grouping image tokens by their closest center lets distant features interact in lightweight single-image super-resolution, but keeping only the hard group label discards the strength of each token-to-center match. We propose Dynamic Prototype Routing (DPR), which builds an image-specific prototype bank from the current input, refines it with learned queries, and retains the maximum token-to-prototype matching score. This routing confidence guides three downstream operations: within-group token ordering, score-gated global attention, and a soft prototype fallback for ambiguous tokens. Integrated into the CATANet backbone, DPRNet is evaluated on five bicubic benchmarks across three upscaling factors. On Urban100, DPRNet achieves 33.15 dB at ×2, 29.06 dB at ×3, and 26.89 dB (0.8089 SSIM) at ×4 with 660 thousand parameters, improving upon published CATANet (33.09, 29.04, and 26.87 dB; 535 thousand parameters at ×4). In a controlled three-seed comparison within the same backbone at ×4, the complete DPR router outperforms an exponential moving-average (EMA) center router by 0.11 dB on Urban100 and 0.06 dB on Set5. Cumulative ablations further show that confidence ordering alone reduces accuracy, whereas combining confidence ordering, score gating, and soft prototype fallback achieves the highest reconstruction quality.
+Grouping image tokens by their closest center enables distant features to interact in lightweight single-image super-resolution (SR), yet retaining only the hard group label discards the strength of each token-to-center match. We propose Dynamic Prototype Routing (DPR), a content-adaptive routing module that constructs an image-specific prototype bank from the current input, refines it via learned slot queries, and retains the maximum token-to-prototype matching score as an internal routing confidence. This confidence signal regulates three downstream operations: within-group token ordering, score-gated global attention, and a soft prototype fallback for ambiguous tokens, supported by a soft-usage balancing loss during training. Integrated into the CATANet backbone, the resulting DPRNet is evaluated on five bicubic SR benchmarks across three upscaling factors. On Urban100, DPRNet reaches 33.15 dB at ×2, 29.06 dB at ×3, and 26.89 dB (0.8089 structural similarity) at ×4 with 660 K parameters, consistently outperforming published CATANet (33.09, 29.04, and 26.87 dB; 535 K parameters at ×4). In controlled three-seed ×4 experiments within the same backbone, full DPR surpasses an exponential moving-average center router by +0.11 dB on Urban100 and +0.06 dB on Set5, and cumulative ablations confirm that the three confidence pathways act synergistically.
 
 Keywords
 single-image super-resolution; token routing; image reconstruction; prototype learning; attention
@@ -37,10 +34,10 @@ Informed consent
 Not applicable.
 
 Data availability
-The study uses DIV2K, Set5, Set14, BSD100, Urban100 and Manga109, available from their respective providers under the applicable terms of use. The authors' implementation and trained weights are not publicly available due to institutional restrictions.
+The study uses DIV2K, Set5, Set14, BSD100, Urban100, and Manga109, available from their respective providers under the applicable terms of use. The authors' implementation and trained weights are not publicly available due to institutional restrictions.
 
 Use of generative AI (match manuscript)
-During manuscript preparation, GPT-6 (OpenAI) assisted with English-language editing and manuscript organization. The authors reviewed and edited all content and take full responsibility for the methods, data, and conclusions.
+During the preparation of this manuscript, the authors used GPT-6 (OpenAI) for English-language editing and manuscript organization. The authors have reviewed and edited the output and take full responsibility for the content of this publication.
 
 Conflicts of interest
 The authors declare no conflicts of interest.

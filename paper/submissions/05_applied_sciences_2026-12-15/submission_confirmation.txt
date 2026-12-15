@@ -1,0 +1,40 @@
+Journal: Applied Sciences (MDPI, T3, SCIE)
+Section: Computing and Artificial Intelligence
+Article Type: Article (Regular submission; no Special Issue)
+Manuscript ID: applsci-4813382
+Title: Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution
+Submitted At: 2026-12-15 21:22 CST (13:22 UTC)
+Portal: MDPI SuSy (https://susy.mdpi.com/)
+Status: Submitted / Pending Pre-check
+
+Authors:
+1. Hainan Huang (Corresponding Author, Mr., huanghainan.7@cug.edu.cn, ORCID: 0009-0002-6971-4311)
+2. Xiang Li (lixiang@cug.edu.cn)
+Affiliation: School of Computer Science, China University of Geosciences (Wuhan), Future City Campus, No. 68 Jincheng Street, East Lake High-tech Development Zone, Wuhan 430078, China
+
+Uploaded Files:
+- Manuscript Source ZIP: DPRNet_Applied_Sciences_source.zip (9.24 MB, 17 pages compiled cleanly via latexmk)
+- Manuscript PDF: DPRNet_Applied_Sciences.pdf
+- Cover Letter PDF: Cover_Letter_DPRNet_Applied_Sciences.pdf (plus verbatim text in SuSy Cover Letter box)
+- Supplementary / Optional Files: None
+
+Key Submission Options:
+- Published materials: No
+- Recruiting Reviewers: Yes
+- Open Peer-Review: No
+- Funding information: No ("This research received no external funding.")
+- Alternative Journals: No
+- Original data generated for this article: Yes
+- Publicly available repository: No
+- Data Availability Statement: "The study uses DIV2K, Set5, Set14, BSD100, Urban100, and Manga109, available from their respective providers under the applicable terms of use. The authors' implementation and trained weights are not publicly available due to institutional restrictions."
+- Generative AI Disclosure: GPT-6 (OpenAI) used for English-language editing and manuscript organization (matching manuscript).
+- Preprints.org: Not selected
+- Preliminary APC: 2400 CHF (invoiced upon acceptance only)
+
+Suggested Reviewers (5 MDPI-native SISR researchers):
+1. Ka-Cheng Choi (rebeccachoi@mpu.edu.mo, Macao Polytechnic University)
+2. Yeon-Kug Moon (ykmoon@sejong.ac.kr, Sejong University)
+3. Jeng-Wei Lin (jhewlin@fcu.edu.tw, Feng Chia University)
+4. Lihua You (lyou@bournemouth.ac.uk, Bournemouth University)
+5. Michal Kawulok (michal.kawulok@polsl.pl, Silesian University of Technology)
+Excluded Reviewers: None
