@@ -5,7 +5,7 @@ Manuscript ID: applsci-4813382
 Title: Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution
 Submitted At: 2026-12-15 21:22 CST (13:22 UTC)
 Portal: MDPI SuSy (https://susy.mdpi.com/)
-Status: Submitted / Pending Pre-check
+Status: Pending resubmission — Editorial Pre-Check revision prepared (2026-12-17 CST; deadline within 3 days, ~2026-12-20)
 
 Authors:
 1. Hainan Huang (Corresponding Author, Mr., huanghainan.7@cug.edu.cn, ORCID: 0009-0002-6971-4311)
@@ -38,3 +38,8 @@ Suggested Reviewers (5 MDPI-native SISR researchers):
 4. Lihua You (lyou@bournemouth.ac.uk, Bournemouth University)
 5. Michal Kawulok (michal.kawulok@polsl.pl, Silesian University of Technology)
 Excluded Reviewers: None
+
+Status History:
+- 2026-12-15 21:22 CST: Submitted / Pending Pre-check (screenshot: submission_confirmation_2026-12-15.png)
+- 2026-12-16 19:32 CST: Pending editor decision (screenshot: status_pending_editor_decision_2026-12-16.png; Author Dashboard displays Manuscript-ID applsci-4813382, Section S: Computing and Artificial Intelligence, Submission Date 2026-12-15. Occurring ~22 hours after submission prior to external peer review, this corresponds to the pre-review editorial/academic-editor screening stage; no formal decision email or review reports received yet.)
+- 2026-12-17 CST: Pending resubmission (Editorial Pre-Check; Assigned Editor: Weishi He, weishi.he@mdpi.com; deadline within 3 days, ~2026-12-20). Academic Editor (Editor 1) requested clarifying how final model checkpoints were selected and addressing overlap between model-selection and evaluation datasets, ideally reporting key comparisons with checkpoints selected independently of test benchmarks. Email archived in precheck_revision_email_2026-12-17.txt; screenshots archived in status_pending_resubmission_2026-12-17.png, academic_editor_comment_2026-12-17.png, and resubmit_upload_form_2026-12-17.png. The revised v2 package in v2_precheck_2026-12-17/ reports archived endpoint evaluations for the main table (x2 at 800k and x3 and x4 at 250k). The x3 and x4 runs retain the historically benchmark-informed x2 initialization at 792.5k. The three-seed ablations use the recorded 250k summaries. The package awaits author upload via SuSy.

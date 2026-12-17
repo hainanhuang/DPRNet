@@ -1,0 +1,9 @@
+From: Ms. Weishi He (Assistant Editor, weishi.he@mdpi.com), Applied Sciences Editorial Office (applsci@mdpi.com)
+Received: 2026-12-17
+Manuscript ID: applsci-4813382
+Title: Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution
+Resubmission Link: https://susy.mdpi.com/user/manuscripts/resubmit/b8bf0a8f90cae4794c55476093f36f7b
+Deadline: Within 3 days (~2026-12-20)
+
+Academic Editor Comments (Editor 1, Stage: Editorial Pre-Check):
+"I would ask you to clarify how the final model checkpoints were selected and address the overlap between the datasets used for model selection and evaluation. Ideally, the key comparisons should be reported using checkpoints selected independently of the test benchmarks."

@@ -1,0 +1,22 @@
+December 17, 2026
+
+Dear Editors of Applied Sciences,
+
+Please find enclosed the revised version of our research article, "Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution" (Manuscript ID: applsci-4813382), resubmitted following the Editorial Pre-Check for publication as an Article in the Computing and Artificial Intelligence section of Applied Sciences (regular submission).
+
+In response to the Academic Editor’s comment, the revised manuscript reports DPRNet at the final training iteration for each scale (800k updates for ×2 and 250k for ×3 and ×4). The revised benchmark table uses the archived evaluations of these endpoints. The manuscript now explains that the existing ×3 and ×4 models were initialized from the earlier 792.5k ×2 checkpoint, whose choice drew on the evaluation benchmarks. The from-scratch ×4 ablations are reported at 250k updates.
+
+On Urban100 at ×4, DPRNet achieves 26.82 dB with 660 K parameters. This is 0.35 dB above SwinIR-light and 0.15 dB above SRFormer-light, with roughly 25% fewer parameters than either model. Within the shared backbone, the three-seed from-scratch comparison gives a mean improvement of 0.11 dB on Urban100 over the exponential moving-average center router.
+
+We confirm that neither the manuscript nor any parts of its content are currently under consideration for publication with or published in another journal. Authorship has not changed; all authors have reviewed and approved the revised manuscript, agree with its resubmission to Applied Sciences, and declare no conflicts of interest.
+
+Thank you for your time and consideration.
+
+Kind regards,
+
+Hainan Huang (Corresponding Author)
+On behalf of Hainan Huang and Xiang Li
+School of Computer Science, China University of Geosciences (Wuhan)
+Future City Campus, No. 68 Jincheng Street, East Lake High-tech Development Zone, Wuhan 430078, China
+Email: huanghainan.7@cug.edu.cn
+ORCID: https://orcid.org/0009-0002-6971-4311

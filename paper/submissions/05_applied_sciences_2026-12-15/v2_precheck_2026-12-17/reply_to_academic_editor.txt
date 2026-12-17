@@ -1,0 +1,20 @@
+Dear Academic Editor,
+
+Thank you very much for your careful pre-check review and constructive comment regarding checkpoint selection and dataset separation.
+
+Comment:
+"I would ask you to clarify how the final model checkpoints were selected and address the overlap between the datasets used for model selection and evaluation. Ideally, the key comparisons should be reported using checkpoints selected independently of the test benchmarks."
+
+Response:
+Thank you for asking us to clarify the checkpoint selection and its overlap with the evaluation datasets. We revised Sections 3.1, 3.5, and 4.4 to distinguish the reporting checkpoint from the initialization used to train each model.
+
+1. Main comparison. Table 1 now reports the existing final-iteration evaluation for one DPRNet checkpoint per scale across all five benchmarks (800k updates for ×2 and 250k for ×3 and ×4). In the original submission, benchmark scores were used to choose among checkpoints, including the 792.5k checkpoint reported for ×2. The revised reporting rule uses the final iteration alone. We reconciled the reported values for all three scales with the archived final-iteration test reports. At ×2, the revision reflects both the change in reporting iteration and a discrepancy between the values previously reported for 792.5k and its archived evaluation. For example, the corrected Urban100 ×4 result is 26.82 dB and 0.8065 SSIM. The abstract, related figures, and discussion now use the corresponding values.
+
+2. Transfer initialization. The existing ×3 and ×4 runs both initialized their backbone from the earlier 792.5k ×2 checkpoint. That historical choice drew on scores from the evaluation benchmarks. Fixed endpoint reporting removes score-based selection of the reported checkpoint within each run. The ×3 and ×4 results still inherit the earlier choice through their initialization, as now stated in Sections 3.1 and 4.4.
+
+3. From-scratch ablations. Tables 4–7 use results recorded for the final 250k checkpoints across the 21 runs. Set5 and Urban100 were monitored during training. The ablation models were initialized from scratch, so this series does not inherit the ×2 checkpoint choice. We retained the previously reported results for the router and confidence-pathway comparisons. For the usage-balancing comparison, we report the recorded occupancy entropy and withdrew the PSNR columns whose source entries were marked as examples.
+
+Thank you for the opportunity to clarify these points.
+
+Kind regards,
+Hainan Huang and Xiang Li

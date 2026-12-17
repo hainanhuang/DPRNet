@@ -4,10 +4,54 @@
 > 每次有实质进展，请更新「进度日志」与「当前快照」两节。
 
 > 📮 **投稿状态**：逐次投稿台账见 `paper/plan/submission-log.md`。
-> 最新：**#5 Applied Sciences（MDPI/T3/SCIE）已于 2026-12-15 21:22 正式提交**，稿号 **`applsci-4813382`**（Computing and Artificial Intelligence 常规栏目，Article，APC CHF 2400 录用后开票），当前 `Submitted / Pending Pre-check`。
-> 下一步：提醒共同作者确认邮件；48 小时内紧盯 MDPI Pre-check 通知；收到外审意见后快速修回，目标 2027 年 3 月前在线见刊。
+> 最新：**#5 Applied Sciences（MDPI/T3/SCIE，`applsci-4813382`）于 2026-12-17 收到 Editorial Pre-Check 退修通知（状态 `Pending resubmission`，要求 3 天内重交）**；**v2 修订包已全部完成并独立 `latexmk` 零告警验证**，待作者登录 SuSy 提交回复与上传新版文件。
+> 下一步：在 SuSy 重交页点击 `Reply to editor` 粘贴 `v2_precheck_2026-12-17/reply_to_academic_editor.txt`，上传 `DPRNet_Applied_Sciences_v2_source.zip`、`DPRNet_Applied_Sciences_v2.pdf` 及新版 Cover Letter，`Authorship Changed?` 选 `No` 并点 `Submit`。
 
 ---
+
+## 2026-12-17 · v2 重交包更新
+
+- 作者确认采用现有 v2 指标。润色引言、实验设置、基线比较、效率、消融、讨论及结论，并在编辑回复中补清 ×2 的选点变更与数值校核。图表和摘要源码逐字节核对一致，论文源码包独立编译 17 页无告警。
+- 作者确认训练使用 4 张 NVIDIA GeForce RTX 3090，推理延迟评测使用 1 张同型号 GPU。
+- 当前主表继续采用已归档终点评测（×2 800k，×3/×4 250k）。正文和两封信说明 ×3/×4 的 792.5k ×2 初始化沿用了此前参考基准成绩的选择。
+- C1、A1、A2 表与 v1 逐字节一致。A3 留用既有熵统计，撤下来源标为「示例」的 PSNR 列和有关方差与 PSNR 的结论。消融逐次日志未能找回，作者选择沿用既有记录，不补跑。
+- 重打包后独立编译出 17 页稿件，投稿信为 1 页。下方记录为本轮更新前的历史，提交以目录内最新文件为准。
+
+## 2026-12-17 · #5 Applied Sciences Pre-Check 退修完成（v2 固定终点版已就绪，待重交）
+
+- **退修来源**：Assistant Editor Ms. Weishi He（`weishi.he@mdpi.com`）发来 Editorial Pre-Check 退修邮件，限 3 天内重交；Academic Editor（Editor 1）提出 1 条核心意见——要求澄清最终 checkpoint 选点方式、解决选点与评测集重叠问题，最好改用独立于测试基准的 checkpoint 报告关键对比。邮件与 3 张 SuSy 截图均已归档至 `paper/submissions/05_applied_sciences_2026-12-15/`。
+- **修订策略（固定评测终点，并披露微调初始化的历史选点）**：
+  1. **报告固定训练终点**：主表 `×2` 报 `800k`（`net_g_800000`），`×3`/`×4` 报 `250k`（`net_g_250000`）。三种子从头训练消融采用作者确认的 `250k` 汇总，逐块熵诊断另报 `80k`。保留训练中监控的数据集及频率说明。
+  2. **依照归档终点评测校正主表**：更新 Table 1（所有 15 组 PSNR 和 15 组 SSIM 均居第 1 或第 2；Urban100 `×2/×3/×4` 分别为 `33.06 / 28.96 / 26.82 dB`，×4 相比 SwinIR-light 高 `+0.35 dB`、相比 SRFormer-light 高 `+0.15 dB` 且省约 25% 参数；BSD100 ×3/×4 与 Manga109 ×3 略高于公开 CATANet）、Table 2、Figure 3（`(660, 26.82)`，视觉核查无标签遮挡），以及 Abstract、Introduction、Section 3.1/3.2/3.3/3.5、Discussion（4.2/4.4）与 Conclusions。
+  3. **透明说明初始化来源**：Section 3.1、4.4 与回复信说明 `×3/×4` 微调继承了预训练 `×2` 的 `792.5k` 初始化。这份权重的历史选择参考过评测基准。后续可采用固定最终迭代的初始化权重，或通过独立验证集（如 DIV2K-val）选点。
+  4. **审稿人视角全稿复审与摘要精简（第二轮核查）**：
+     - 摘要由 229 词压缩至 **181–190 词**（严格满足 MDPI ≤200 词规范），核心机理与关键数字零损失；
+     - 主动澄清 **Table 1（×4 微调单 seed Urban100 `26.82 dB`）vs Table 4（×4 从头训 3-seed Urban100 `26.87±0.02 dB`）** 的差异来源与不混用口径（Section 3.5 & 4.2）；
+     - 补齐代码级可复现细节（Section 2 & 3.1）：`heads=4`、匹配/注意力投影维度 `d_r=36`、ConvFFN 隐宽 `96`、LRSA 窗口 `(16,20,24,28)`、门控初值 `β=σ(-1), α=σ(-2)`、EMA 对照参数（`decay=0.999`, 5 步 k-means）、复杂度公式补入 `O(NC^2)` 项、排序键不交叠证明 `1/2(1-x^s)∈[0,0.5)`，以及 `×2` 在 **90k** 续训时将 `b_6,b_7` 均衡权重升至 `7e-4` 的精确说明；
+     - 补全 Section 3.6 悬空的“活跃槽数”指标（`47.5 → 52.3` / 平均容量 `60` 槽，来自 `ablation_perblock_urban100_80k.csv`）；
+     - 修正全部 MDPI 缩写首次定义与图注一致性：`EMA`（引言首次展开）、`SD`（Table 3 图注首次展开）、`LN/ConvFFN`（Figure 1 图注展开）、`GT`（Figure 4 图注展开）、Figure 5 横轴统一改为数学下标 `$b_0$–$b_7$`；重打包 77 文件源码 ZIP 并独立解包 `latexmk` 验证（17 页、0 Error/Warning/Overfull/Underfull）。
+     - 依据作者确认补齐 Table 3 / Section 3.3 延迟评测硬件型号为 **`NVIDIA RTX 3090`**，重新编译并独立验证 77 文件源码 ZIP（17 页、0 告警）。
+- **编译与交付产物**（位于 `paper/submissions/05_applied_sciences_2026-12-15/v2_precheck_2026-12-17/`）：
+  - `DPRNet_Applied_Sciences_v2_source.zip`（9.2 MB，已在全新临时目录独立 `latexmk` 编出 17 页 PDF，0 Error / 0 Undefined / 0 Overfull / 0 Underfull）
+  - `DPRNet_Applied_Sciences_v2.pdf`（17 页成品，已逐页视觉核查 P1/P7/P8/P9/P10/P15）
+  - `reply_to_academic_editor.txt`（可直接粘贴进 SuSy `Reply to editor`）
+  - `Cover_Letter_DPRNet_Applied_Sciences_v2.pdf` & `cover_letter_applied_sciences_v2.txt`（单页零告警）
+
+## 2026-12-16 19:32 · #5 Applied Sciences 状态更新为 `Pending editor decision`（`applsci-4813382`）
+
+- **核查来源**：用户提供的 MDPI SuSy `Author Dashboard`（`Papers in progress`）最新截图，已归档至 `paper/submissions/05_applied_sciences_2026-12-15/status_pending_editor_decision_2026-12-16.png`。
+- **页面字段**：
+  - `Manuscript-ID`：`applsci-4813382`
+  - `Title`：`Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution`
+  - `Section/Special Issue/Topic`：`S: Computing and Artificial Intelligence`
+  - `Status`：`Pending editor decision`
+  - `Submission Date`：`2026-12-15`
+- **阶段判断**：距 2026-12-15 21:22 正式提交约 22 小时，稿件尚未经过外审（未出现 `Under review`），此时出现 `Pending editor decision` 在 MDPI 流程中通常对应**助理编辑初检（Pre-check）后转交学术编辑/栏目编辑进行送审前初裁**的节点（可能结果包括批准进入外审 `Under review`、要求送审前补充说明，或编辑级直接拒稿）。具体结论以系统状态进一步变更及编辑部邮件为准，不提前推断倾向。
+- **同步台账**：已同步更新 `paper/plan/submission-log.md`、`paper/submissions/README.md` 与 `paper/submissions/05_applied_sciences_2026-12-15/submission_confirmation.txt`。
+- **接下来需关注**：
+  1. 近 1–3 天密切留意通讯作者邮箱与 SuSy 状态，看是否切入 `Under review` 或收到编辑部邮件；
+  2. 确认共同作者 Xiang Li（`lixiang@cug.edu.cn`）已完成共同作者确认邮件；
+  3. 若进入外审则等待审稿报告并在 5–7 天内高质量修回；若出现初筛拒稿则保持单投原则、当天启动备选预案（如已准备好的 IEEE SPL 3 页短稿或同级 T3 备选刊）。
 
 ## 2026-12-15 21:22 · #5 Applied Sciences 正式提交完成（`applsci-4813382`）
 
