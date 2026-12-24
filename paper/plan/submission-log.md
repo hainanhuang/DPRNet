@@ -6,7 +6,7 @@
 > `/Users/bytedance/WorkSpace/DPRNet/DPRNet_投稿推荐.csv`。
 > 各次投稿的完整本地材料统一存放在 `paper/submissions/`，目录索引见其中
 > `README.md`。
-> **2026-12-17 最新状态**：**#5 Applied Sciences（MDPI，T3，SCIE，`applsci-4813382`）收到 Editorial Pre-Check 退修通知（状态 `Pending resubmission`，要求 3 天内重交，约 2026-12-20 前）**。学术编辑仅提出 1 条方法学意见：要求澄清最终 checkpoint 选点方式并解决选点与评测数据集重叠问题，最好改用独立于测试基准的 checkpoint 报告关键对比。**v2 修订包已完成独立编译验证（17 页 0 告警）**，主表采用**固定评测终点**（`×2@800k / ×3@250k / ×4@250k`）并对齐归档评测，三种子消融沿用作者确认的 `250k` 汇总，正文与回复信披露 `×3/×4` 初始化仍沿用此前参考评测基准选出的 `×2@792.5k` 权重，成品与回复信位于 `paper/submissions/05_applied_sciences_2026-12-15/v2_precheck_2026-12-17/`，待作者在 SuSy 上传重交。以下 12 月 13 日记录留作历史。
+> **2026-12-24 更新** · #5 Applied Sciences（`applsci-4813382`）处于 **Under review**。Weishi He 确认带高亮的修订稿已发给审稿人，SuSy 稿件概览也已更新为最新版。[编辑回信](../submissions/05_applied_sciences_2026-12-15/editor_version_confirmation_2026-12-24.txt)
 > 2026-12-13：TVCJ 仍在审，**未撤稿、未转投**。在审稿指标与其所引原始日志存在差异，需要先由作者核实并联系编辑。新的 Applied Sciences / IEEE SPL 双路线、数据明细与审阅副本见[本次改投资料](../revisions/2026-12-13/README.md)；下文以往推断、时间和推荐顺序仅代表当时判断。
 > 作者补充：此前已两次邮件催询进度，均未收到回复，发送日期及正文未提供。下面提到的 11 月草稿是当时留档，不据此推断上述两封信的日期或内容。已准备[出版社支持工单草稿](../revisions/2026-12-13/TVC_support_request.txt)，尚未提交。
 
@@ -20,7 +20,7 @@
 | 2 | **Machine Vision and Applications (MVAP)** | T4 | Springer | **2026-08-02** | `main_springer`（价值锚点重构版） | ↩️ **作者主动撤稿** | **2026-09-01** | 撤稿时页面仍显示 `With editor`；因毕业时限不能接受预期长周期而撤回，非拒稿 |
 | 3 | **Computers & Graphics** | T4 | Elsevier | **2026-09-23** | `main_cag_anonymous`（双栏、行号、双匿名） | ❌ **Desk reject** | **2026-09-23** | 稿号 `CAG-D-26-01076`；未外审，仅因 scope mismatch |
 | 4 | **The Visual Computer (TVCJ)** | T3 | Springer | **2026-09-29** | `submissions/04_the_visual_computer_2026-09-29`（实名主稿 + 可编辑源 ZIP） | ↩️ **作者主动撤稿** | **2026-12-15** | 10-21 后长期无更新且两次催稿未复；12-14 发正式撤稿信并开支持工单 `#12194738`，12-15 16:10 收到 Springer Nature 书面确认已撤回（非拒稿） |
-| 5 | **Applied Sciences** | T3 | MDPI | **2026-12-15** | `submissions/05_applied_sciences_2026-12-15/v2_precheck_2026-12-17`（v2 固定终点版 17 页 PDF + LaTeX 源 ZIP） | ✏️ **Pending resubmission**（Pre-check v2 已备妥，待 3 天内重交） | — | 稿号 **`applsci-4813382`**；12-17 收到学术编辑 Pre-check 意见（checkpoint 选点独立性）；v2 主表按已归档终点评测报告（`×2@800k / ×3@250k / ×4@250k`），说明微调初始化的历史选点；目标 2027-03 前在线见刊 |
+| 5 | **Applied Sciences** | T3 | MDPI | **2026-12-15** | 预审修订稿 | **Under review** | — | 稿号 applsci-4813382，编辑确认修订稿已送审，SuSy 稿件概览已更新 |
 
 ---
 
@@ -234,15 +234,18 @@
 - **标题**：Confidence-Guided Token Routing with Image-Specific Prototypes for Lightweight Image Super-Resolution
 - **栏目 / 稿件类型**：`Computing and Artificial Intelligence`（常规栏目，未选 Special Issue）/ `Article`
 - **投稿时间**：2026-12-15 21:22 CST（13:22 UTC），平台 MDPI SuSy
-- **当前状态**：`Pending resubmission`（2026-12-17 收到 Editorial Pre-Check 退修通知，Assigned Editor: Weishi He，3 天内截止；v2 修订包已备妥待重交）
+- **Under review**。12 月 21 日 SuSy 截图显示在审，编辑随后确认修订稿已发给审稿人。
 - **状态时间线**：
   - `2026-12-15 21:22 CST`：`Submitted / Pending Pre-check`（截图 `submission_confirmation_2026-12-15.png`）
   - `2026-12-16 19:32 CST`：`Pending editor decision`（截图 `status_pending_editor_decision_2026-12-16.png`；距投稿约 22 小时，尚未经过外审，属于 MDPI 初检后的学术编辑/栏编送审前初筛决定阶段，暂未收到正式决定邮件或外审意见）
   - `2026-12-17 CST`：`Pending resubmission`（Editorial Pre-Check，Assigned Editor `Weishi He`；邮件归档 `precheck_revision_email_2026-12-17.txt`，系统截图归档 `status_pending_resubmission_2026-12-17.png` / `academic_editor_comment_2026-12-17.png` / `resubmit_upload_form_2026-12-17.png`；已按「固定最终迭代协议」完成 v2 修订、零告警编译与逐点英文回复信，归档 `v2_precheck_2026-12-17/`，待重交）
+  - 2026-12-18：作者报告 v2 已重交，收到 2400 CHF APC 核对邮件。APC 确认状态未知。
+  - 2026-12-21：SuSy 显示 Under review，截图 status_under_review_2026-12-21.png。收到 Weishi He 联系人通知及预印本邀请。详情页及作者下载的 PDF 摘要均显示 v1 数据，实际送审文件待编辑核对。
+  - 2026-12-24 记录：作者提供 Weishi He 的回信。编辑确认随信所附的高亮修订稿就是送审版本，SuSy 稿件概览也已更新为最新版。[编辑回信](../submissions/05_applied_sciences_2026-12-15/editor_version_confirmation_2026-12-24.txt)
 - **通讯作者**：Hainan Huang（Mr.，`huanghainan.7@cug.edu.cn`，ORCID `0009-0002-6971-4311`）；第二作者 Xiang Li（`lixiang@cug.edu.cn`）
 - **共同单位**：School of Computer Science, China University of Geosciences (Wuhan), Future City Campus, No. 68 Jincheng Street, East Lake High-tech Development Zone, Wuhan 430078, China
 - **本地归档**：`paper/submissions/05_applied_sciences_2026-12-15/`（含 17 页编译定稿 `DPRNet_Applied_Sciences.pdf`、9.24 MB 完整 LaTeX 源包 `DPRNet_Applied_Sciences_source.zip`、正式单页 `Cover_Letter_DPRNet_Applied_Sciences.pdf`、字段卡、推荐审稿人清单、提交确认记录、确认页截图 `submission_confirmation_2026-12-15.png` 与 2026-12-16 状态截图 `status_pending_editor_decision_2026-12-16.png`）
-- **核心数值口径**：沿用作者确认值（Urban100 ×2/×3/×4：`33.15 / 29.06 / 26.89 dB`，×4 SSIM `0.8089`，`660 K` 参数；Manga109 ×4：`31.32 dB / 0.9181`；三随机种子 ×4 C1 消融：DPR `26.87±0.02` vs EMA `26.76±0.06` dB on Urban100，`32.57±0.02` vs `32.51±0.04` dB on Set5）。独立 `latexmk` 验证 0 Error / 0 Undefined / 0 Overfull / 0 Underfull。
+- **v1 初投稿数值口径**：沿用作者确认值（Urban100 ×2/×3/×4：`33.15 / 29.06 / 26.89 dB`，×4 SSIM `0.8089`，`660 K` 参数；Manga109 ×4：`31.32 dB / 0.9181`；三随机种子 ×4 C1 消融：DPR `26.87±0.02` vs EMA `26.76±0.06` dB on Urban100，`32.57±0.02` vs `32.51±0.04` dB on Set5）。独立 `latexmk` 验证 0 Error / 0 Undefined / 0 Overfull / 0 Underfull。
 - **关键提交选项**：
   - `Published materials`: No；`Recruiting Reviewers`: Yes（加速编审认领）；`Open Peer-Review`: No；`Funding`: No（与正文一致）；`Alternative Journals`: No（避免自动转投至非 T3 期刊）；未选 `Preprints.org`；
   - `Data Availability`: `Original data generated = Yes`，`Publicly available repository = No`，已填入与正文逐字一致的声明（使用公开基准数据集，代码与权重因机构限制不公开）；
@@ -256,8 +259,7 @@
   5. Michal Kawulok (`michal.kawulok@polsl.pl`, Silesian University of Technology)
 - **后续跟进**：
   1. 提醒共同作者 Xiang Li（`lixiang@cug.edu.cn`）留意并确认 MDPI 共同作者确认邮件；
-  2. 24–48 小时内关注邮箱与 SuSy 预审（Pre-check）状态，如有格式/声明补充需求当天响应；
-  3. 外审返修预计 2–4 周，收到审稿意见后在 5–7 天内高质量回复以冲刺 2027 年 3 月前在线见刊。
+  2. 等待审稿意见或编辑决定。若收到返修通知，按编辑给定的期限准备逐条回复。
 
 ---
 
@@ -278,8 +280,8 @@
 #4 The Visual Computer (T3, Springer, 订阅免费)  ↩️ 2026-12-15 作者主动撤稿
       │  （外审 77 天无决定且两次催稿未复；工单 #12194738 次日书面确认撤回）
       ▼
-#5 Applied Sciences (T3, MDPI, SCIE, 常规栏目, APC CHF 2400)  ✏️ Pending resubmission（2026-12-17 Pre-check v2 已备妥，applsci-4813382）
-      │  （3 天内重交；v2 主表按归档终点评测 800k/250k/250k 报告并披露微调初始化来源；归档 paper/submissions/05_applied_sciences_2026-12-15/v2_precheck_2026-12-17/）
+#5 Applied Sciences (T3, MDPI, SCIE, 常规栏目, APC CHF 2400)  Under review（applsci-4813382）
+      │  （编辑确认修订稿已送审，SuSy 稿件概览已更新）
 ```
 
 - 模板成本：TVCJ 可复用 `main_springer` 正文，但需刷新作者信息、cover letter、

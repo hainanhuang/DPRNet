@@ -9,7 +9,7 @@ Each directory is self-contained and has its own upload/status README.
 | 2 | Machine Vision and Applications | 2026-08-02 | Withdrawn by the author on 2026-09-01 | `02_machine_vision_and_applications_2026-08-02/` |
 | 3 | Computers & Graphics | 2026-09-23 | Desk rejected for scope mismatch on 2026-09-23 | `03_computers_and_graphics_2026-09-23/` |
 | 4 | The Visual Computer | 2026-09-29 | Withdrawn by the author on 2026-12-15 (confirmed in writing, Ticket #12194738) | `04_the_visual_computer_2026-09-29/` |
-| 5 | Applied Sciences (MDPI) | 2026-12-15 | Pending resubmission — Editorial Pre-Check v2 ready (`applsci-4813382`, 2026-12-17) | `05_applied_sciences_2026-12-15/` |
+| 5 | Applied Sciences (MDPI) | 2026-12-15 | Under review (`applsci-4813382`). Editor confirmed the revised manuscript was sent to the reviewer. | `05_applied_sciences_2026-12-15/` |
 
 ## Rules
 

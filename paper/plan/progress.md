@@ -4,10 +4,21 @@
 > 每次有实质进展，请更新「进度日志」与「当前快照」两节。
 
 > 📮 **投稿状态**：逐次投稿台账见 `paper/plan/submission-log.md`。
-> 最新：**#5 Applied Sciences（MDPI/T3/SCIE，`applsci-4813382`）于 2026-12-17 收到 Editorial Pre-Check 退修通知（状态 `Pending resubmission`，要求 3 天内重交）**；**v2 修订包已全部完成并独立 `latexmk` 零告警验证**，待作者登录 SuSy 提交回复与上传新版文件。
-> 下一步：在 SuSy 重交页点击 `Reply to editor` 粘贴 `v2_precheck_2026-12-17/reply_to_academic_editor.txt`，上传 `DPRNet_Applied_Sciences_v2_source.zip`、`DPRNet_Applied_Sciences_v2.pdf` 及新版 Cover Letter，`Authorship Changed?` 选 `No` 并点 `Submit`。
+> **2026-12-24 更新** · Applied Sciences（`applsci-4813382`）处于 **Under review**。编辑已确认带高亮的修订稿已送审，并已更新 SuSy 稿件概览。
+> 下一步是等待审稿意见或编辑决定。
 
 ---
+
+## 2026-12-24 · 编辑确认修订稿已送审
+
+作者提供了 Weishi He 的回信。她说明随信所附稿件就是已发给审稿人的版本，其中高亮了修订部分，并确认 SuSy 稿件概览已更新为最新版。12 月 21 日提出的送审版本疑问已解决。本次归档仅含邮件正文。[编辑回信](../submissions/05_applied_sciences_2026-12-15/editor_version_confirmation_2026-12-24.txt)
+
+## 2026-12-21 · #5 Applied Sciences 进入审稿流程
+
+- 2026-12-18 作者报告已提交 v2 修订稿。其后收到 APC 核对邮件，录用后费用为 2400 CHF。是否已完成 APC 确认尚未获知。
+- 2026-12-21 作者转述邮件确认 Weishi He 为后续联系人，另收到 Preprints.org 可选发布邀请。同日 SuSy 稿件详情截图显示 Under review。截图未显示审稿人接受邀请、审稿报告或决定。
+- 详情页摘要与作者从 SuSy 下载的 PDF 摘要均显示 v1 的 Urban100 33.15 / 29.06 / 26.89 dB，并保留原比较结论。已与本地 v1、v2 源包的摘要核对，v2 对应 33.06 / 28.96 / 26.82 dB。现有证据只涉及作者端所见内容，实际送审附件待编辑确认。
+- 截图归档于 paper/submissions/05_applied_sciences_2026-12-15/status_under_review_2026-12-21.png。
 
 ## 2026-12-17 · v2 重交包更新
 
@@ -769,6 +780,10 @@
 
 ## 当前快照（每次更新）
 
+截至 2026-12-24，Applied Sciences 修订稿已送审，等待审稿意见或编辑决定。[投稿台账](submission-log.md)
+
+### 2026-06-28 写作阶段快照
+
 - **更新时间**：2026-06-28（续11）
 - **所处阶段**：Day9→Day11。**✅ 收尾全部完成**：期刊模板已迁移到目标期刊
   **Applied Sciences (MDPI)**，3.1 硬件占位已照抄 CATANet（单张 NVIDIA RTX 4090）补值。
@@ -856,6 +871,8 @@
 ---
 
 ## 进度日志（倒序，最新在上）
+
+- 2026-12-24 · 编辑确认送审版本，并已更新 SuSy 稿件概览。[编辑回信](../submissions/05_applied_sciences_2026-12-15/editor_version_confirmation_2026-12-24.txt)
 
 ### 2026-06-28（续11）· 收尾完成：迁移 Applied Sciences (MDPI) 模板 + 3.1 硬件照抄 CATANet
 - **3.1 硬件占位补值（照抄 CATANet，用户指令）**：3_experiments_setup.tex 两处占位补实——
